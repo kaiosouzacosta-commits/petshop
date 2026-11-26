@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Julio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="nome"><span class="n1">Pet</span><span class="n2">Neto</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html" link-menu">Home</a></li>
+                <li><a class="link-menu">Sobre</a></li>
+                <li><a href="serviços.html" class="link-menu">Serviços</a></li>
+                <li><a href="#contato" class="link-menu">Contato</a></li>
+            </ul>
+        </nav>
+        <button class="botao-login">Login</button>
+    </header>
+    <main>
+        <!--abre uma nova aba target="_blank"-->
+        <!--define o link href="compra.html"-->
+        <ul class="servicos">
+            <li><a target="_blank" href="compra.html" class="lista-servicos">
+                    <h2 class="h2-servicos">Banho</h2>
+                    <img src="img/banho.png" class="img-card">
+                    <p class="preco">R$ 50,00</p>
+                </a></li>
+            <li><a target="_blank" href="compra.html" class="lista-servicos">
+                    <h2 class="h2-servicos">Racao</h2>
+                    <img src="img/racao.png" class="img-card">
+                    <p class="preco">R$ 70,00</p>
+                </a></li>
+            <li><a target="_blank" href="compra.html" class="lista-servicos">
+                    <h2 class="h2-servicos">Vacina</h2>
+                    <img src="img/vacina.png" class="img-card">
+                    <p class="preco">R$ 35,50</p>
+                </a></li>
+        </ul>
+       <button onclick="Whatsapp()"class="agenda">Agendar Pet</button>
+    </main>
+
+    <footer>
+         <div id="contato" class="contato">
+        <h1>Contato</h1>
+        <p>WhatsApp: <a target="_blank" href="https://wa.me/5544999204861?text=I">(44 9999999)</a></p>
+        <p>Email: nome@gmail.com</p>
+        <p>Endereço: <a target="_blank" href="https://maps.app.goo.gl/utFX5wTgHgtpf4Ku6">(abrir mapa)</a> Av. Central, 128 - Balneário Camboriú SC</p>
+        <p>Horário: Seg a Sabádo, 8h às 23h</p>
+    </div>
+        <p>&copy; 2026 Julio Veterinario</p>
+    </footer>
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
