@@ -1,5 +1,3 @@
-console.log("Kaio Pet Shop carregado com sucesso!");
-
 async function imagemApi() {
     const imgElemento = document.querySelector(".img-dog");
     if (!imgElemento) return;
@@ -17,7 +15,7 @@ imagemApi();
 function Whatsapp() {
     const texto = "Olá! Vim pelo site do Kaio Pet Shop e gostaria de agendar um horário para o meu pet.";
     const textoFormatado = encodeURIComponent(texto);
-    const url = "https://wa.me/5544999204861?text=" + textoFormatado;
+    const url = "https://wa.me/5544999873651?text=" + textoFormatado;
     window.open(url, '_blank');
 }
 
@@ -45,7 +43,7 @@ function finalizarCompra(event) {
     const servico = document.getElementById("servico-escolhido").value;
 
     const texto = `Olá! Meu nome é ${tutor} e gostaria de agendar/comprar no Kaio Pet Shop:\n- Pet: ${pet}\n- Serviço/Produto: ${servico}`;
-    const url = "https://wa.me/5544999204861?text=" + encodeURIComponent(texto);
+    const url = "https://wa.me/5544999873651?text=" + encodeURIComponent(texto);
     window.open(url, '_blank');
 }
 
