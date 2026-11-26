@@ -1,62 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pet Julio</title>
+    <title>Kaio Pet Shop</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
-   <header>
-        <div class="nome"><span class="n1">Pet</span><span class="n2">Neto</span></div>
+    <header>
+        <div class="nome"><span class="n1">Kaio</span> <span class="n2">Pet Shop</span></div>
         <nav>
             <ul>
-                <li><a class="link-menu">Home</a></li>
+                <li><a href="index.html" class="link-menu ativo">Home</a></li>
                 <li><a href="#sobre" class="link-menu">Sobre</a></li>
                 <li><a href="serviços.html" class="link-menu">Serviços</a></li>
-                <li><a href="#contato" class="link-menu">Contato</a></li>
+                <li><a href="contato.html" class="link-menu">Contato</a></li>
             </ul>
         </nav>
-        <button class="botao-login">Login</button>
+        <button class="botao-login" onclick="alert('Área de login em breve!')">Login</button>
     </header>
-    <main>
-        <img src="./img/3f9e624eeae8f2679e076b3620c508e7.jpg" alt="logo-pet" class="logo">
-        <div class="texto">
-            <h1 class="titulo">NÓS CUIDAMOS</h1>
-            <h2 class="sub-titulo">Do Seu Pet</h2>
-            <p class="paragrafo"> Oferecemos todo o carinho e a dedicação que o seu melhor amigo merece. Cuidamos da
-                saúde e do bem-estar do seu pet
-                com profissionais qualificados e muito amor.</p>
-                <button class="botao-explore" onclick="imagemApi()">Explore</button>
 
-    </main>
-    </div class=dogs-div>
-        <img src="" class="img-dog">
-        </div>
-        <section id="sobre" class="sobre">
-        <h1 class="titulo-video">Sobre NomePet</h1>
-        <iframe class="video" width="426" height="240" src="https://www.youtube.com/embed/BCqJCOWUc-Q" title="Giant Pit Bull Hulk &amp; The Newborn Baby | DOG DYNASTY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <main>
+        <section class="hero">
+            <img src="./img/3f9e624eeae8f2679e076b3620c508e7.jpg" alt="Logo Kaio Pet Shop" class="logo">
+            <div class="texto">
+                <h1 class="titulo">NÓS CUIDAMOS</h1>
+                <h2 class="sub-titulo">Do Seu Melhor Amigo</h2>
+                <p class="paragrafo">
+                    No <strong>Kaio Pet Shop</strong>, oferecemos todo o carinho e a dedicação que o seu pet merece. 
+                    Cuidamos da saúde, higiene e bem-estar do seu companheiro com profissionais qualificados e muito amor.
+                </p>
+                <div class="botoes-hero">
+                    <button class="botao-explore" onclick="imagemApi()">Ver Novo Pet</button>
+                    <a href="serviços.html" class="botao-secundario">Nossos Serviços</a>
+                </div>
+            </div>
         </section>
 
+        <section class="galeria-api">
+            <h2 class="titulo-galeria">Nossos Clientes Fofos</h2>
+            <div class="dogs-div">
+                <img src="" alt="Foto aleatória de cachorro" class="img-dog">
+            </div>
+        </section>
 
+        <section id="sobre" class="sobre">
+            <h2 class="titulo-video">Sobre o Kaio Pet Shop</h2>
+            <p class="subtitulo-video">Conheça um pouco mais sobre o amor que temos pelos animais</p>
+            <iframe class="video" src="https://www.youtube.com/embed/BCqJCOWUc-Q"
+                title="Vídeo institucional Kaio Pet Shop" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+    </main>
 
-<footer>
-    <div id="contato" class="contato">
-        <h1>Contato</h1>
-        <p>WhatsApp: <a target="_blank" href="https://wa.me/5544999204861?text=I">(44 999999)</a></p>
-        <p>Email: nome@gmail.com</p>
-        <p>Endereço: <a target="_blank" href="https://maps.app.goo.gl/utFX5wTgHgtpf4Ku6">(abrir mapa)</a> Av. Central, 128 - Balneário Camboriú SC</p>
-        <p>Horário: Seg a Sabádo, 8h às 23h</p>
-    </div>
-        <p>&copy; 2026 Julio Veterinario</p>
+    <footer>
+        <div id="contato" class="contato">
+            <h2>Contato</h2>
+            <p>WhatsApp: <a target="_blank" href="https://wa.me/5544999204861">(44) 99920-4861</a></p>
+            <p>Email: contato@kaiopetshop.com</p>
+            <p>Endereço: <a target="_blank" href="https://maps.app.goo.gl/utFX5wTgHgtpf4Ku6">Av. Central, 128 - Balneário Camboriú, SC</a></p>
+            <p>Horário: Seg a Sábado, 8h às 23h</p>
+        </div>
+        <p class="copyright">&copy; 2026 Kaio Pet Shop - Todos os direitos reservados</p>
     </footer>
-
-
 
     <script src="app.js"></script>
 </body>
