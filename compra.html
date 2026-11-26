@@ -1,1 +1,60 @@
-Comprando!
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Pedido - Kaio Pet Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="nome"><span class="n1">Kaio</span> <span class="n2">Pet Shop</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="link-menu">Home</a></li>
+                <li><a href="index.html#sobre" class="link-menu">Sobre</a></li>
+                <li><a href="serviços.html" class="link-menu">Serviços</a></li>
+                <li><a href="contato.html" class="link-menu">Contato</a></li>
+            </ul>
+        </nav>
+        <button class="botao-login" onclick="alert('Área de login em breve!')">Login</button>
+    </header>
+
+    <main class="pagina-interna">
+        <div class="caixa-formulario">
+            <h1 class="titulo">Finalizar Pedido</h1>
+            <p class="subtitulo-pagina" id="resumo-item">Preencha os dados abaixo para confirmar</p>
+
+            <form class="form-pet" onsubmit="finalizarCompra(event)">
+                <input type="text" id="nome-tutor" placeholder="Seu nome completo" required>
+                <input type="text" id="nome-pet" placeholder="Nome do seu pet" required>
+                <select id="servico-escolhido" required>
+                    <option value="Banho & Tosa - R$ 50,00">Banho & Tosa - R$ 50,00</option>
+                    <option value="Ração Premium - R$ 70,00">Ração Premium - R$ 70,00</option>
+                    <option value="Vacinação - R$ 35,50">Vacinação - R$ 35,50</option>
+                </select>
+                <button type="submit" class="agenda">Confirmar e Enviar no WhatsApp</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div id="contato" class="contato">
+            <h2>Contato</h2>
+            <p>WhatsApp: <a target="_blank" href="https://wa.me/5544999873651">(44) 999873651</a></p>
+            <p>Email: contato@kaiopetshop.com</p>
+            <p>Endereço: <a target="_blank" href="https://maps.app.goo.gl/utFX5wTgHgtpf4Ku6">Av. Central, 128 - Balneário Camboriú, SC</a></p>
+            <p>Horário: Seg a Sábado, 8h às 23h</p>
+        </div>
+        <p class="copyright">&copy; 2026 Kaio Pet Shop - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
