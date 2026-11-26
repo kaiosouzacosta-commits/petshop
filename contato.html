@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato - Kaio Pet Shop</title>
+    <title>Finalizar Pedido - Kaio Pet Shop</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,7 @@
                 <li><a href="index.html" class="link-menu">Home</a></li>
                 <li><a href="index.html#sobre" class="link-menu">Sobre</a></li>
                 <li><a href="serviços.html" class="link-menu">Serviços</a></li>
-                <li><a href="contato.html" class="link-menu ativo">Contato</a></li>
+                <li><a href="contato.html" class="link-menu">Contato</a></li>
             </ul>
         </nav>
         <button class="botao-login" onclick="alert('Área de login em breve!')">Login</button>
@@ -27,14 +27,18 @@
 
     <main class="pagina-interna">
         <div class="caixa-formulario">
-            <h1 class="titulo">Fale Conosco</h1>
-            <p class="subtitulo-pagina">Envie sua dúvida ou agende uma visita no Kaio Pet Shop</p>
+            <h1 class="titulo">Finalizar Pedido</h1>
+            <p class="subtitulo-pagina" id="resumo-item">Preencha os dados abaixo para confirmar</p>
 
-            <form class="form-pet" onsubmit="enviarMensagem(event)">
-                <input type="text" placeholder="Seu nome" required>
-                <input type="email" placeholder="Seu e-mail" required>
-                <textarea rows="4" placeholder="Como podemos ajudar você e seu pet?" required></textarea>
-                <button type="submit" class="agenda">Enviar Mensagem</button>
+            <form class="form-pet" onsubmit="finalizarCompra(event)">
+                <input type="text" id="nome-tutor" placeholder="Seu nome completo" required>
+                <input type="text" id="nome-pet" placeholder="Nome do seu pet" required>
+                <select id="servico-escolhido" required>
+                    <option value="Banho & Tosa - R$ 50,00">Banho & Tosa - R$ 50,00</option>
+                    <option value="Ração Premium - R$ 70,00">Ração Premium - R$ 70,00</option>
+                    <option value="Vacinação - R$ 35,50">Vacinação - R$ 35,50</option>
+                </select>
+                <button type="submit" class="agenda">Confirmar e Enviar no WhatsApp</button>
             </form>
         </div>
     </main>
@@ -42,9 +46,9 @@
     <footer>
         <div id="contato" class="contato">
             <h2>Contato</h2>
-            <p>WhatsApp: <a target="_blank" href="https://wa.me/5544999204861">(44) 999873651</a></p>
+            <p>WhatsApp: <a target="_blank" href="https://wa.me/5544999873651">(44) 99987-3651</a></p>
             <p>Email: contato@kaiopetshop.com</p>
-            <p>Endereço: <a target="_blank" href="https://maps.app.goo.gl/utFX5wTgHgtpf4Ku6">Av. Central, 128 - Balneário Camboriú, SC</a></p>
+            <p>Endereço: <a target="_blank" href="https://www.google.com/maps/search/?api=1&query=Av.+Brasil,+1280+-+Maring%C3%A1,+PR">Av. Brasil, 1280 - Maringá, PR</a></p>
             <p>Horário: Seg a Sábado, 8h às 23h</p>
         </div>
         <p class="copyright">&copy; 2026 Kaio Pet Shop - Todos os direitos reservados</p>
